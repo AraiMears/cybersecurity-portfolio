@@ -1,0 +1,3 @@
+# Professional Statement
+
+I am an aspiring Cybersecurity Analyst with a strong background in technical operations, system coordination, and IT support. Experienced in managing complex operational workflows and high-stakes live broadcast environments, I bring high attention to detail, structured problem-solving, and strict adherence to standard operating procedures. Currently, I am sharpening my technical expertise in risk management, security frameworks (NIST CSF), network security, SIEM tools, Linux, SQL, and Python to protect organizational assets and mitigate evolving cyber threats. My goal is to help organizations strengthen their security posture, maintain data privacy, and respond effectively to security incidents.
